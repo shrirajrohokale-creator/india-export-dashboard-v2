@@ -1,6 +1,6 @@
 {
-  "run_started_utc": "2026-12-12T04:19:50Z",
-  "last_run_utc": "2026-12-12T04:19:52Z",
+  "run_started_utc": "2026-12-13T03:00:40Z",
+  "last_run_utc": "2026-12-13T03:00:47Z",
   "all_series_ok": false,
   "last_full_success_utc": null,
   "series": {
@@ -12,16 +12,13 @@
       "units": "INR per 1 USD",
       "frequency": "Monthly (period average)",
       "file": "data/imf_inr_per_usd.csv",
-      "last_attempt_utc": "2026-12-12T04:19:50Z",
+      "last_attempt_utc": "2026-12-13T03:00:40Z",
       "last_success_utc": "2026-12-12T04:19:50Z",
       "first_observation_date": "1957-01-01",
       "latest_observation_date": "2026-11-01",
       "rows": 839,
-      "status": "ok",
-      "error": "",
-      "rows_added": 0,
-      "new_latest_observation": false,
-      "notes": ""
+      "status": "stale",
+      "error": "RuntimeError: IMF ER/IND.XDC_USD.PA_RT.M: [+/csv] HTTP 401 | [+/json] HTTP 401 | [~/csv] HTTP 401 | [~/json] HTTP 401"
     },
     "bop_goods_exports": {
       "id": "bop_goods_exports",
@@ -31,13 +28,13 @@
       "units": "USD billions",
       "frequency": "Quarterly",
       "file": "data/bop_goods_exports.csv",
-      "last_attempt_utc": "2026-12-12T04:19:50Z",
+      "last_attempt_utc": "2026-12-13T03:00:41Z",
       "last_success_utc": null,
       "first_observation_date": null,
       "latest_observation_date": null,
       "rows": null,
       "status": "failed",
-      "error": "ValueError: scale check failed: latest value 1.32e+08 (USD bn) is outside the plausible range 30 to 300; check the units before trusting this series"
+      "error": "RuntimeError: IMF BOP/IND.CD_T.G.USD.Q: [+/csv] HTTP 401 | [+/json] HTTP 401 | [~/csv] HTTP 401 | [~/json] HTTP 401"
     },
     "bop_services_exports": {
       "id": "bop_services_exports",
@@ -47,7 +44,7 @@
       "units": "USD billions",
       "frequency": "Quarterly",
       "file": "data/bop_services_exports.csv",
-      "last_attempt_utc": "2026-12-12T04:19:50Z",
+      "last_attempt_utc": "2026-12-13T03:00:42Z",
       "last_success_utc": null,
       "first_observation_date": null,
       "latest_observation_date": null,
@@ -63,13 +60,13 @@
       "units": "USD billions",
       "frequency": "Quarterly",
       "file": "data/bop_computer_services.csv",
-      "last_attempt_utc": "2026-12-12T04:19:51Z",
+      "last_attempt_utc": "2026-12-13T03:00:43Z",
       "last_success_utc": null,
       "first_observation_date": null,
       "latest_observation_date": null,
       "rows": null,
       "status": "failed",
-      "error": "ValueError: scale check failed: latest value 5.138e+07 (USD bn) is outside the plausible range 5 to 150; check the units before trusting this series"
+      "error": "RuntimeError: IMF BOP/IND.CD_T.SI2.USD.Q: [+/csv] HTTP 401 | [+/json] got JSON, but scaling needs the CSV format | [~/csv] HTTP 401 | [~/json] HTTP 401"
     },
     "bop_current_account": {
       "id": "bop_current_account",
@@ -79,13 +76,13 @@
       "units": "USD billions",
       "frequency": "Quarterly",
       "file": "data/bop_current_account.csv",
-      "last_attempt_utc": "2026-12-12T04:19:51Z",
+      "last_attempt_utc": "2026-12-13T03:00:44Z",
       "last_success_utc": null,
       "first_observation_date": null,
       "latest_observation_date": null,
       "rows": null,
       "status": "failed",
-      "error": "ValueError: scale check failed: latest value -4.219e+06 (USD bn) is outside the plausible range 0 to 100; check the units before trusting this series"
+      "error": "RuntimeError: IMF BOP/IND.NETCD_T.CAB.USD.Q: [+/csv] HTTP 401 | [+/json] got JSON, but scaling needs the CSV format | [~/csv] HTTP 401 | [~/json] HTTP 401"
     },
     "bop_financial_account": {
       "id": "bop_financial_account",
@@ -95,13 +92,13 @@
       "units": "USD billions",
       "frequency": "Quarterly",
       "file": "data/bop_financial_account.csv",
-      "last_attempt_utc": "2026-12-12T04:19:51Z",
+      "last_attempt_utc": "2026-12-13T03:00:46Z",
       "last_success_utc": null,
       "first_observation_date": null,
       "latest_observation_date": null,
       "rows": null,
       "status": "failed",
-      "error": "ValueError: scale check failed: latest value -2.343e+06 (USD bn) is outside the plausible range 0 to 150; check the units before trusting this series"
+      "error": "RuntimeError: IMF BOP/IND.NNAFANIL_T.FAB.USD.Q: [+/csv] HTTP 401 | [+/json] got JSON, but scaling needs the CSV format | [~/csv] HTTP 401 | [~/json] HTTP 401"
     }
   }
 }
